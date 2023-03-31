@@ -60,3 +60,11 @@ Did you mute Desktop Audio? The Desktop Audio track captures all desktop audio. 
 ### The sound setup worked great for the sample recording but on stream it wasn't working right
 
 Are your recording audio tracks configured the same as your streaming audio tracks?
+
+
+## Screenshots
+
+Screenshot of the popup you see after clicking "More sound settings." Under the 2nd tab called Recording, you can see StereoMix is enabled.
+
+![image](https://user-images.githubusercontent.com/88961088/229029616-4f6454a8-733d-4a08-9087-f997101a7940.png)
+
