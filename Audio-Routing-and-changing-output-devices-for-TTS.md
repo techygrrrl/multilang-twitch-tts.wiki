@@ -6,8 +6,11 @@ One way to work around this so that you don't stream text-to-speech is to use Re
 
 ## Instructions
 
+### Setup
+
 Assuming you want to listen to TTS via your headphones, here are some instructions:
 
+- **Plug in your headphones**.
 - In Sound settings, **make headphones your default audio output device**
 - In Sound settings, under Recording, find and **enable StereoMix as a recording device**. 
     - In the Playback tab, click the checkbox to **listen to this device**. 
@@ -21,6 +24,15 @@ Assuming you want to listen to TTS via your headphones, here are some instructio
 - **Do a test recording** and play it back. Ensure you have everything set up properly. Only once you've confirmed this is working should you start streaming. This is highly recommended since debugging audio problems on stream can be a stressful experience. This also assumes your recording audio tracks are configured the same as your streaming audio tracks.
 
 This **should** generally be the process to allow you to not stream the TTS. If you think I'm missing any instructions, feel free to suggest an edit.
+
+
+### Tear-down
+
+You will want to reverse some of these settings so you can use your computer as normal. This will prevent an annoying feedback sound from happening.
+
+- Disable StereoMix
+- You can safely unplug your headphones
+
 
 
 ## Troubleshooting
