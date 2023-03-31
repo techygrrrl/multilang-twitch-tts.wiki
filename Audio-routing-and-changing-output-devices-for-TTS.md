@@ -23,6 +23,7 @@ Assuming you want to listen to TTS via your headphones, here are some instructio
 - In the per-app settings for audio:
     - **Game audio to desktop audio**: Output your game audio to your Realtek device
     - **TTS audio to headphones**: Output the audio for the Multilingual TTS app to your headphones
+    - **Other apps to desktop audio**: If for some reason you want to use Discord and TTS at the same, or you have other apps you want to share audio for (e.g. your browser), make sure to output these apps' audio to your Realtek device as well (like you did with your game audio)
 - **Do a test recording** and play it back. Ensure you have everything set up properly. Only once you've confirmed this is working should you start streaming. This is highly recommended since debugging audio problems on stream can be a stressful experience. This also assumes your recording audio tracks are configured the same as your streaming audio tracks.
 
 This **should** generally be the process to allow you to not stream the TTS. If you think I'm missing any instructions, feel free to suggest an edit.
