@@ -6,6 +6,8 @@ One way to work around this so that you don't stream text-to-speech is to use Re
 
 ## Instructions
 
+Read both setup and teardown instructions before streaming.
+
 ### Setup
 
 Assuming you want to listen to TTS via your headphones, here are some instructions:
