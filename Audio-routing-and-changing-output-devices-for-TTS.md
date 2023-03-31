@@ -45,6 +45,13 @@ You will want to reverse some of these settings so you can use your computer as 
 Apparently some versions of Windows don't have the Realtek StereoMix utility installed. You'll have to look it up and install it. If you are in this boat, you may want to look into alternatives to StereoMix because it isn't the most user-friendly thing to use.
 
 
+### I'm not able to use StereoMix due to my setup
+
+If your current setup doesn't allow you to use StereoMix, maybe one of the below issues could help:
+
+- [This issue #8](https://github.com/techygrrrl/multilang-twitch-tts/issues/8#issuecomment-1492679861) that uses Voicemeeter Potato
+
+
 ### I don't see StereoMix in OBS as an audio option
 
 Did you restart OBS after enabling StereoMix? This may be required. 
