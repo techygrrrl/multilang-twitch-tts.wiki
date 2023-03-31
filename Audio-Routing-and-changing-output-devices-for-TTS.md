@@ -69,7 +69,7 @@ Screenshot of the popup you see after clicking "More sound settings." Under the 
 ![image](https://user-images.githubusercontent.com/88961088/229029616-4f6454a8-733d-4a08-9087-f997101a7940.png)
 
 
-Screenshot of game audio configured to be output to the speakers (Realtek device) and TTS to the default audio device, which should be your headphones.
+Screenshot of game audio configured to be output to the speakers (Realtek device) and TTS to the default audio device, which should be your headphones. These settings are under Volume mixer (for app input).
 
 ![image](https://user-images.githubusercontent.com/88961088/229030997-3416d213-081e-4361-ad83-f32e187868e9.png)
 
