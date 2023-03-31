@@ -4,6 +4,8 @@ One way to work around this so that you don't stream text-to-speech is to use Re
 
 **Note**: StereoMix is a bit cumbersome and confusing to use, but it is possible!
 
+## Instructions
+
 Assuming you want to listen to TTS via your headphones, here are some instructions:
 
 - In Sound settings, **make headphones your default audio output device**
